@@ -11,7 +11,7 @@ Copies the articles you've saved in [Readplace](https://readplace.com) into your
 
 ## What it does not do
 
-- It doesn't sync highlights or notes.
+- It doesn't sync a new highlight on its own. Your Readplace highlights and their notes come at the end of the article's note, and **Refresh all notes** brings later ones into notes you haven't edited.
 - It doesn't write tags or an author. A note has a published date only when one is known.
 - It doesn't sync a subset of your saves. Saves in every readlist come across.
 - Sync goes one way, into the vault. Changes in Obsidian don't reach Readplace.
