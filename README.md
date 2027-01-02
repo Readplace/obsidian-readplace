@@ -5,17 +5,16 @@ Copies the articles you've saved in [Readplace](https://readplace.com) into your
 ## What it does
 
 - Syncs every save in your Readplace account. There's no choice of readlist or tab: every article you've saved becomes 1 note.
-- Writes each article as one Markdown note in a single folder, `Readplace` by default. The note holds the document Readplace returns: properties, the AI summary once it's ready, and the full text as Markdown.
+- Writes each article as one Markdown note in a single folder, `Readplace` by default. The note holds the document Readplace returns: properties, the AI summary once it's ready, the full text as Markdown, and your highlights with their notes at the end.
 - Syncs every 60 minutes while Obsidian is open, and whenever you run **Sync now**.
 - Shows a notice with what a sync did: created, updated, left as edited, still processing and skipped.
 
 ## What it does not do
 
-- It doesn't sync a new highlight on its own. Your Readplace highlights and their notes come at the end of the article's note, and **Refresh all notes** brings later ones into notes you haven't edited.
 - It doesn't write tags or an author. A note has a published date only when one is known.
 - It doesn't sync a subset of your saves. Saves in every readlist come across.
 - Sync goes one way, into the vault. Changes in Obsidian don't reach Readplace.
-- A note you edit is yours. The plugin stops updating it, so a summary that arrives later won't reach it.
+- A note you edit is yours. The plugin stops updating it, so a summary or a highlight that arrives later won't reach it.
 - It never deletes notes. Removing an article in Readplace leaves its note in place.
 - An article still being processed arrives with its properties and little or no text. It fills in on a later sync, as long as you haven't edited the note.
 
@@ -62,13 +61,13 @@ The plugin stores a SHA-256 hash of what it last wrote to each note, and compare
 | The note was removed from the vault | Doesn't recreate it. |
 | The article is no longer in Readplace | Leaves the note alone. |
 
-A sync fetches an article again when Readplace reports a change to its content, summary, title, reading status or read date. If the title changes on an unedited note that still has its original name, the note is renamed and Obsidian updates links to it.
+A sync fetches an article again when Readplace reports a change to its content, summary, highlights, title, reading status or read date. If the title changes on an unedited note that still has its original name, the note is renamed and Obsidian updates links to it.
 
 A note you move or rename while the plugin is running keeps receiving updates. A note moved while the plugin is off, or on another device, counts as removed.
 
 ## Account and payment
 
-The plugin is free. It needs a Readplace account, which has a 14-day trial with no card, then a subscription. A lapsed account is read-only and still syncs.
+The plugin is free. It needs a Readplace account, which is free too, with no card. A free account saves new articles within daily limits, and the plugin syncs every article it has saved. An account that stops paying for the paid plan goes back to the free one and still syncs.
 
 ## Network use
 
